@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "109413208962",
+    "project_id": "fcm-puskesmas-asemrowo",
+    "storage_bucket": "fcm-puskesmas-asemrowo.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:109413208962:android:2bbcbb6461d2c3e60a359b",
+        "android_client_info": {
+          "package_name": "com.example.puskesmas_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC8YWri8e8sTpL3ymEH8ebiQ3ZYQRhqZdM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
